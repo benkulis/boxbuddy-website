@@ -33,7 +33,7 @@
 <tr><td>Email address and name</td><td>To identify your account</td><td>Only if you sign in with Apple, Google or an email code (Apple may give us a private relay address)</td></tr>
 <tr><td>Packages: tracking numbers, carrier and names you enter, plus the delivery city or ZIP code the carrier reports</td><td>To track them and show their status</td><td>When you add a package</td></tr>
 <tr><td>Default delivery location, or one for a single package (a ZIP code or address you enter)</td><td>To show where packages are headed when the carrier doesn't say</td><td>Only if you set one in Settings</td></tr>
-<tr><td>Shipping emails from a connected Gmail account</td><td>To find tracking numbers automatically</td><td>Only if you connect Gmail; see <a href="#gmail">Gmail</a> below</td></tr>
+<tr><td>Shipping emails from a connected Gmail or Outlook account, or emails you forward to your BoxBuddy address</td><td>To find tracking numbers automatically</td><td>Only if you connect a mailbox or forward emails; see <a href="#gmail">Gmail</a> below</td></tr>
 <tr><td>Subscription status</td><td>To unlock BoxBuddy Plus</td><td>If you subscribe</td></tr>
 <tr><td>Push notification tokens</td><td>To send delivery alerts and Live Activity updates</td><td>If you allow notifications</td></tr>
 <tr><td>Usage events, crash reports and diagnostic logs</td><td>To understand which features are used and fix bugs</td><td>While you use the app</td></tr>
@@ -41,6 +41,9 @@
 </table>
 <p>We do <strong>not</strong> track you across other companies' apps or websites, do not use advertising identifiers, and do not sell or share your personal data for advertising.</p>
 <p>Usage events are tied to your account id only. They never include your email address, name, tracking numbers, package names, addresses or email contents.</p>
+
+<h2 id="outlook">Outlook and forwarded emails</h2>
+<p>If you connect Outlook, BoxBuddy reads shipping-related messages through Microsoft Graph with read-only access, the same way as Gmail below. Disconnecting deletes our access tokens; you can also remove BoxBuddy at <a href="https://account.live.com/consent/Manage">account.live.com/consent</a>. Emails you forward to your personal BoxBuddy address are read once to find tracking numbers and are not stored.</p>
 
 <h2 id="gmail">Gmail</h2>
 <p>If you connect Gmail, BoxBuddy reads messages from shipping senders to find tracking numbers and the sender's name (for example "Amazon"). For Amazon orders it also reads the order number, whether the order was placed, shipped, out for delivery, delivered or canceled, and the item name from the email's subject line, which becomes the package's name. We store the tracking or order number, carrier, sender name, that delivery status and the package name, not the email itself (never prices or addresses). You can disconnect Gmail in Settings at any time, which revokes our access with Google.</p>
