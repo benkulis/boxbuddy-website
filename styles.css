@@ -187,7 +187,11 @@ main.doc .contact { margin-top: 0; }
 .badge { display: block; color: #a7beff; font-weight: 500; font-size: 15px; margin-bottom: 12px; }
 
 .l-cta { text-align: center; padding: 64px 0 96px; }
-.l-cta p { color: var(--text-2); font-size: 18px; margin: 0 0 32px; }
+.l-cta h2 { margin-bottom: 32px; }
+.cta-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 24px; }
+.text-link { color: var(--text); font-weight: 500; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--text) 30%, transparent); text-underline-offset: 4px; transition: text-decoration-color .16s var(--ease); }
+.text-link:hover { text-decoration-color: currentColor; }
+.plus-card .plus-trial { margin-top: 20px; font-size: 15px; color: rgba(255, 255, 255, .72); }
 
 @media (max-width: 880px) {
   .l-hero { padding-top: 40px; }
@@ -211,4 +215,10 @@ main.doc .contact { margin-top: 0; }
 }
 @media (max-width: 420px) {
   .l-hero-visual .phone { width: 232px; }
+}
+
+/* Respect the system "reduce motion" setting: no hover/press movement or transitions */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+  .button:active, .nav-cta:active { transform: none; }
 }
