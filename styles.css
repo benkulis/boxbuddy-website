@@ -47,7 +47,8 @@ header.site .bar { max-width: 1120px; margin: 0 auto; display: flex; align-items
 nav.site { display: flex; gap: 4px; font-size: 15px; font-weight: 500; margin-left: auto; }
 nav.site a { color: var(--text-2); text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: color .16s var(--ease), background-color .16s var(--ease); }
 nav.site a:hover { color: var(--text); background: var(--tint); }
-nav.site a[aria-current="page"] { color: var(--text); background: var(--tint); }
+/* Current page: a thin underline, not a filled pill (a pill beside "Get the app" reads as a second button) */
+nav.site a[aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--primary); text-underline-offset: 8px; }
 .nav-cta { background: var(--primary); color: #fff; font-weight: 500; font-size: 15px; text-decoration: none; padding: 8px 16px; border-radius: 10px; white-space: nowrap; transition: background-color .16s var(--ease), transform .16s var(--ease); }
 .nav-cta:hover { background: var(--primary-hover); }
 .nav-cta:active { transform: scale(.98); }
@@ -118,6 +119,7 @@ main.doc .contact { margin-top: 0; }
   .js nav.site { display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; gap: 2px; margin: 0; padding: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 8px 24px rgba(10, 20, 40, .08); }
   .js .bar.open nav.site { display: flex; }
   .js nav.site a { padding: 12px; font-size: 17px; color: var(--text); }
+  .js nav.site a[aria-current="page"] { background: var(--tint); text-decoration: none; }
   .js .nav-cta { margin-left: auto; }
   .js .menu-btn { display: inline-flex; }
   .nav-cta { padding: 8px 12px; font-size: 14px; }
