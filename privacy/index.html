@@ -35,6 +35,7 @@
 <tr><td>Packages: tracking numbers, carrier and names you enter, plus the delivery city or ZIP code the carrier reports</td><td>To track them and show their status</td><td>When you add a package</td></tr>
 <tr><td>Default delivery location, or one for a single package (a ZIP code or address you enter)</td><td>To show where packages are headed when the carrier doesn't say</td><td>Only if you set one in Settings</td></tr>
 <tr><td>Shipping emails from a connected Gmail or Outlook account, or emails you forward to your BoxBuddy address</td><td>To find tracking numbers automatically</td><td>Only if you connect a mailbox or forward emails; see <a href="#gmail">Gmail</a> below</td></tr>
+<tr><td>Delivery status of an Amazon order, and the carrier and tracking number Amazon handed it to</td><td>To track it</td><td>Only if you use Update from Amazon; see <a href="#amazon">Amazon orders</a> below</td></tr>
 <tr><td>Subscription status</td><td>To unlock BoxBuddy Plus</td><td>If you subscribe</td></tr>
 <tr><td>Push notification tokens</td><td>To send delivery alerts and Live Activity updates</td><td>If you allow notifications</td></tr>
 <tr><td>Usage events, crash reports and diagnostic logs</td><td>To understand which features are used and fix bugs</td><td>While you use the app</td></tr>
@@ -49,6 +50,9 @@
 <h2 id="gmail">Gmail</h2>
 <p>If you connect Gmail, BoxBuddy reads messages from shipping senders to find tracking numbers and the sender's name (for example "Amazon"). For Amazon orders it also reads the order number, whether the order was placed, shipped, out for delivery, delivered or canceled, and the item name from the email's subject line, which becomes the package's name. We store the tracking or order number, carrier, sender name, that delivery status and the package name, not the email itself (never prices or addresses). You can disconnect Gmail in Settings at any time, which revokes our access with Google.</p>
 <p>BoxBuddy's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is never used for advertising, never sold, and never read by people except where you ask us to for support, where required for security, or where required by law.</p>
+
+<h2 id="amazon">Amazon orders</h2>
+<p>If you tap <strong>Update from Amazon</strong> on an Amazon order, BoxBuddy opens Amazon's website inside the app so you can sign in to your own Amazon account. Your Amazon sign-in and session stay on your device: BoxBuddy never receives your Amazon password or session. The app reads that order's page and its Track package page on your device, and sends us only the order's delivery status (ordered, shipped, out for delivery or delivered) and, when Amazon handed the order to UPS, USPS, FedEx or DHL, that carrier and its tracking number, which we then track like any other package. Nothing else from your Amazon account (other orders, prices, addresses or payment details) is sent to us. Amazon handles your visit under its own privacy notice. You can sign out of Amazon from the same screen, which deletes the Amazon session from your device.</p>
 
 <h2>Service providers</h2>
 <p>We share data only with providers that run BoxBuddy for us:</p>
