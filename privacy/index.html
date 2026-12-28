@@ -21,7 +21,7 @@
 <section class="page-head"><div class="wrap">
   <span class="eyebrow">Legal</span>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: December 23, 2026</p>
+  <p class="meta">Last updated: December 28, 2026</p>
 </div></section>
 <main class="doc"><div class="wrap">
 <p>BoxBuddy ("we") helps you track packages. This policy explains what we collect, why, and the choices you have. Questions: <a href="mailto:support@boxbuddy.net">support@boxbuddy.net</a>.</p>
@@ -35,7 +35,7 @@
 <tr><td>Packages: tracking numbers, carrier and names you enter, plus the delivery city or ZIP code the carrier reports</td><td>To track them and show their status</td><td>When you add a package</td></tr>
 <tr><td>Default delivery location, or one for a single package (a ZIP code or address you enter)</td><td>To show where packages are headed when the carrier doesn't say</td><td>Only if you set one in Settings</td></tr>
 <tr><td>Shipping emails from a connected Gmail or Outlook account, or emails you forward to your BoxBuddy address</td><td>To find tracking numbers automatically</td><td>Only if you connect a mailbox or forward emails; see <a href="#gmail">Gmail</a> below</td></tr>
-<tr><td>Delivery status of an Amazon order, and the carrier and tracking number Amazon handed it to</td><td>To track it</td><td>Only if you use Update from Amazon; see <a href="#amazon">Amazon orders</a> below</td></tr>
+<tr><td>Amazon orders: order number, item name, delivery status, and the carrier and tracking number Amazon handed it to</td><td>To add and track them</td><td>Only if you connect Amazon or use Update from Amazon; see <a href="#amazon">Amazon orders</a> below</td></tr>
 <tr><td>Subscription status</td><td>To unlock BoxBuddy Plus</td><td>If you subscribe</td></tr>
 <tr><td>Push notification tokens</td><td>To send delivery alerts and Live Activity updates</td><td>If you allow notifications</td></tr>
 <tr><td>Usage events, crash reports and diagnostic logs</td><td>To understand which features are used and fix bugs</td><td>While you use the app</td></tr>
@@ -48,16 +48,27 @@
 <p>If you connect Outlook, BoxBuddy reads shipping-related messages through Microsoft Graph with read-only access, the same way as Gmail below. Disconnecting deletes our access tokens; you can also remove BoxBuddy at <a href="https://account.live.com/consent/Manage">account.live.com/consent</a>. Emails you forward to your personal BoxBuddy address are read once to find tracking numbers and are not stored.</p>
 
 <h2 id="gmail">Gmail</h2>
-<p>If you connect Gmail, BoxBuddy reads messages from shipping senders to find tracking numbers and the sender's name (for example "Amazon"). For Amazon orders it also reads the order number, whether the order was placed, shipped, out for delivery, delivered or canceled, and the item name from the email's subject line, which becomes the package's name. We store the tracking or order number, carrier, sender name, that delivery status and the package name, not the email itself (never prices or addresses). You can disconnect Gmail in Settings at any time, which revokes our access with Google.</p>
-<p>BoxBuddy's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is never used for advertising, never sold, and never read by people except where you ask us to for support, where required for security, or where required by law.</p>
+<p><strong>What we read.</strong> If you connect Gmail, BoxBuddy searches your mailbox for messages containing shipping words such as "tracking", "shipped" or "delivered", and for Amazon order emails. It skips spam, trash, sent mail and drafts. It reads the sender, subject and text of the matches, which can include messages that turn out not to be about a package. It does not open attachments. The first check covers the last 30 days. After that BoxBuddy checks about every 30 minutes while you have BoxBuddy Plus, even when the app is closed, until you disconnect. Access is read-only: we can't send, change or delete your email.</p>
+<p><strong>How we use it.</strong> Only to find your packages, add them to your list, show and alert you to their status, and keep those features working. For Amazon orders we also read the order number, whether the order was placed, shipped, out for delivery, delivered or canceled, and the item name or category in the subject line, which becomes the package's name.</p>
+<p><strong>What we keep.</strong> Your Gmail address, encrypted access tokens, and for each package the tracking or order number, carrier, sender name, delivery status and package name (never prices or addresses). We don't store the emails. We keep the ID Gmail gives each message for up to 45 days, so we don't read it twice.</p>
+<p><strong>Who we share it with.</strong> Ship24 and the carrier receive tracking numbers to return their status. Supabase and Render host our database and server. PostHog receives usage events, such as how many messages were checked and packages found, and a package's carrier and delivery status, but never email content, tracking numbers, package names or addresses.</p>
+<p><strong>How we protect it.</strong> Data is encrypted while it is sent, and Gmail access tokens are also encrypted in our database.</p>
+<p><strong>Disconnecting and deleting.</strong> You can disconnect Gmail at any time in Settings or, if your Plus has ended, under <strong>Account</strong> on the subscription screen. We then ask Google to revoke our access, and delete our tokens and the message IDs. You can also remove BoxBuddy at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Packages already found stay in your list until you delete them. We also remember the tracking and order numbers we found, so a package you deleted isn't added again. Deleting your BoxBuddy account erases all of this.</p>
+<p><strong>Limits on use.</strong> BoxBuddy's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We don't use Gmail or other Google Workspace data to develop, improve or train AI or machine learning models. Gmail data is never used for advertising, never sold, and never read by people except where you ask us to for support, where required for security, or where required by law.</p>
 
 <h2 id="amazon">Amazon orders</h2>
-<p>If you tap <strong>Update from Amazon</strong> on an Amazon order, BoxBuddy opens Amazon's website inside the app so you can sign in to your own Amazon account. Your Amazon sign-in and session stay on your device: BoxBuddy never receives your Amazon password or session. The app reads that order's page and its Track package page on your device, and sends us only the order's delivery status (ordered, shipped, out for delivery or delivered) and, when Amazon handed the order to UPS, USPS, FedEx or DHL, that carrier and its tracking number, which we then track like any other package. Nothing else from your Amazon account (other orders, prices, addresses or payment details) is sent to us. Amazon handles your visit under its own privacy notice. You can sign out of Amazon from the same screen, which deletes the Amazon session from your device.</p>
+<p>BoxBuddy reads Amazon only if you sign in to your own Amazon account inside the app, from <strong>Connect Amazon</strong> in Settings or <strong>Update from Amazon</strong> on an order. Your Amazon sign-in and session stay on your device: BoxBuddy never receives your Amazon password or session. The pages are read on your device, and only this is sent to us:</p>
+<ul>
+<li><strong>Update from Amazon</strong>: that order's delivery status (ordered, shipped, out for delivery or delivered) and, when Amazon handed it to UPS, USPS, FedEx or DHL, that carrier and its tracking number, which we then track like any other package.</li>
+<li><strong>Connect Amazon</strong>: the same, plus the order number, item name and delivery status of each order on the first page of your Amazon order list, so new orders can be added for you. Orders that are already delivered are not added as packages; we keep only their order number, so they aren't added later.</li>
+</ul>
+<p>After you sign in, BoxBuddy reads these pages again when you open the app or pull to refresh, until you sign out of Amazon. Prices, addresses, payment details and the rest of your Amazon account are never sent to us. Amazon handles these visits under its own privacy notice. <strong>Disconnect</strong> in Settings, or <strong>Sign out of Amazon</strong> on either Amazon screen, stops this and deletes the Amazon session from your device. Signing out of BoxBuddy does too.</p>
 
 <h2>Service providers</h2>
 <p>We share data only with providers that run BoxBuddy for us:</p>
 <ul>
 <li><strong>Supabase</strong>: authentication and database hosting.</li>
+<li><strong>Render</strong>: runs our server.</li>
 <li><strong>Ship24 and the carrier delivering each package</strong> (for example USPS, UPS, FedEx, DHL or another courier): receive tracking numbers to return their status.</li>
 <li><strong>Apple</strong>: Sign in with Apple, push notifications, App Store payments, and Apple Maps, which receives the ZIP code or address you type (to suggest matches) and package locations (to place them on the map).</li>
 <li><strong>RevenueCat</strong>: manages subscriptions (account id and purchase history).</li>
@@ -67,9 +78,9 @@
 
 <h2>Retention and deletion</h2>
 <ul>
-<li><strong>Delete account</strong> (Settings &gt; Delete account) erases your packages, settings, connected mailboxes and sign-in account right away. Analytics records tied to your account id are deleted on request (see below).</li>
+<li><strong>Delete account</strong> (Settings &gt; Delete account, or Account on the subscription screen) erases your packages, settings, connected mailboxes and sign-in account right away. Analytics records tied to your account id are deleted on request (see below).</li>
 <li>Guest accounts that haven't been used for 90 days are deleted automatically.</li>
-<li>To improve delay predictions we keep de-identified delivery timing records after a package is delivered or deleted: the carrier, the state or country it shipped from and to, scan times and the dates the carrier estimated. They contain no account id, tracking number, package name, address or scan details, so they can't be linked back to you and aren't deleted with your account.</li>
+<li>To improve delay predictions we keep de-identified delivery timing records after a package is delivered or deleted: the carrier, the state or country it shipped from and to, scan times and the dates the carrier estimated. They contain no account id, tracking number, package name, address or scan details, so they can't be linked back to you and aren't deleted with your account. We don't keep these records for packages found in your email.</li>
 <li>Turning off delivery alerts or signing out removes this device's notification token.</li>
 </ul>
 
