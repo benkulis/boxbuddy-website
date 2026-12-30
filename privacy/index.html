@@ -38,10 +38,11 @@
 <tr><td>Amazon orders: order number, item name, delivery status, and the carrier and tracking number Amazon handed it to</td><td>To add and track them</td><td>Only if you connect Amazon or use Update from Amazon; see <a href="#amazon">Amazon orders</a> below</td></tr>
 <tr><td>Subscription status</td><td>To unlock BoxBuddy Plus</td><td>If you subscribe</td></tr>
 <tr><td>Push notification tokens</td><td>To send delivery alerts and Live Activity updates</td><td>If you allow notifications</td></tr>
-<tr><td>Usage events, crash reports and diagnostic logs</td><td>To understand which features are used and fix bugs</td><td>While you use the app</td></tr>
+<tr><td>Usage events, crash reports and diagnostic logs</td><td>To understand which features are used and fix bugs</td><td>While you use the app, unless you turn off Share usage data</td></tr>
 </tbody>
 </table>
 <p>We do <strong>not</strong> track you across other companies' apps or websites, do not use advertising identifiers, and do not sell or share your personal data for advertising.</p>
+<p>You can turn these off at any time with <strong>Share usage data</strong> in Settings, or under Account on the subscription screen. We then stop sending usage events, crash reports and logs about you.</p>
 <p>Usage events are tied to your account id only. They never include your email address, name, tracking numbers, package names, addresses or email contents.</p>
 <p>They include the choices you tap in the questions shown when you first open the app, such as where you shop.</p>
 
@@ -79,14 +80,14 @@
 
 <h2>Retention and deletion</h2>
 <ul>
-<li><strong>Delete account</strong> (Settings &gt; Delete account, or Account on the subscription screen) erases your packages, settings, connected mailboxes and sign-in account right away. Analytics records tied to your account id are deleted on request (see below).</li>
+<li><strong>Delete account</strong> (Settings &gt; Delete account, or Account on the subscription screen) erases your packages, settings, connected mailboxes and sign-in account right away. We also ask PostHog to delete the analytics records tied to your account id. That request is sent automatically, usually within a few hours, and PostHog can take a few weeks to erase everything.</li>
 <li>Guest accounts that haven't been used for 90 days are deleted automatically, unless they have an active or recently ended BoxBuddy Plus subscription.</li>
 <li>To improve delay predictions we keep de-identified delivery timing records after a package is delivered or deleted: the carrier, the state or country it shipped from and to, scan times and the dates the carrier estimated. They contain no account id, tracking number, package name, address or scan details, so they can't be linked back to you and aren't deleted with your account. We don't keep these records for packages found in your email.</li>
 <li>Turning off delivery alerts or signing out removes this device's notification token.</li>
 </ul>
 
 <h2>Your rights</h2>
-<p>You can access, correct or delete your data, or object to analytics, by emailing <a href="mailto:support@boxbuddy.net">support@boxbuddy.net</a>. Depending on where you live (for example the EU, UK or California) you may have additional rights, including the right to complain to your data protection authority.</p>
+<p>You can turn off analytics in the app (Share usage data). You can access, correct or delete your data by emailing <a href="mailto:support@boxbuddy.net">support@boxbuddy.net</a>. Depending on where you live (for example the EU, UK or California) you may have additional rights, including the right to complain to your data protection authority.</p>
 
 <h2>Children</h2>
 <p>BoxBuddy is not directed at children under 13 (or the minimum age in your country) and we do not knowingly collect their data.</p>
