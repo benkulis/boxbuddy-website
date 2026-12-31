@@ -8,7 +8,7 @@
   --primary-hover: #2a50c9;
   --tint: #eaf0ff;
   --dark: #18283d;
-  --plus: #18283d;
+  --pricing: #18283d;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 @media (prefers-color-scheme: dark) {
@@ -21,7 +21,7 @@
     --primary: #a7beff;
     --primary-hover: #bccdff;
     --tint: #1f3150;
-    --plus: #1f3150;
+    --pricing: #1f3150;
   }
 }
 
@@ -161,7 +161,7 @@ main.doc .contact { margin-top: 0; }
 .row { display: grid; grid-template-columns: 320px 1fr; gap: 80px; align-items: center; padding: 64px 0; }
 .row.flip .phone { order: 2; }
 .row .phone { width: 300px; justify-self: center; }
-.row h2, .l-grid h2, .l-plus h2, .l-cta h2 { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
+.row h2, .l-grid h2, .l-pricing h2, .l-cta h2 { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
 .row p { font-size: 18px; color: var(--text-2); max-width: 500px; margin: 0; }
 .ticks { list-style: none; padding: 0; margin: 24px 0 0; }
 .ticks li { position: relative; padding-left: 28px; margin: 8px 0; font-weight: 500; }
@@ -182,10 +182,10 @@ main.doc .contact { margin-top: 0; }
 .ico { display: block; width: 20px; height: 20px; margin-bottom: 12px; color: var(--text-2); }
 .ico svg { display: block; width: 20px; height: 20px; }
 
-.l-plus { padding: 48px 0; }
-.plus-card { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; background: var(--plus); color: #fff; border-radius: 20px; padding: 48px; }
-.plus-card p { color: rgba(255, 255, 255, .78); font-size: 18px; margin: 0; }
-.plus-card .ticks li::before { background-color: rgba(255, 255, 255, .72); }
+.l-pricing { padding: 48px 0; }
+.pricing-card { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; background: var(--pricing); color: #fff; border-radius: 20px; padding: 48px; }
+.pricing-card p { color: rgba(255, 255, 255, .78); font-size: 18px; margin: 0; }
+.pricing-card .ticks li::before { background-color: rgba(255, 255, 255, .72); }
 .badge { display: block; color: #a7beff; font-weight: 500; font-size: 15px; margin-bottom: 12px; }
 
 .l-cta { text-align: center; padding: 64px 0 96px; }
@@ -193,7 +193,7 @@ main.doc .contact { margin-top: 0; }
 .cta-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 24px; }
 .text-link { color: var(--text); font-weight: 500; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--text) 30%, transparent); text-underline-offset: 4px; transition: text-decoration-color .16s var(--ease); }
 .text-link:hover { text-decoration-color: currentColor; }
-.plus-card .plus-trial { margin-top: 20px; font-size: 15px; color: rgba(255, 255, 255, .72); }
+.pricing-card .pricing-terms { margin-top: 20px; font-size: 15px; color: rgba(255, 255, 255, .72); }
 
 @media (max-width: 880px) {
   .l-hero { padding-top: 40px; }
@@ -213,7 +213,7 @@ main.doc .contact { margin-top: 0; }
   .row .phone { width: 248px; }
   .row p { margin: 0 auto; }
   .ticks { display: inline-block; text-align: left; }
-  .plus-card { grid-template-columns: 1fr; padding: 32px 24px; }
+  .pricing-card { grid-template-columns: 1fr; padding: 32px 24px; }
 }
 @media (max-width: 420px) {
   .l-hero-visual .phone { width: 232px; }
