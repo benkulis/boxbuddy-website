@@ -12,12 +12,12 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.png?v=3" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=9">
+<link rel="stylesheet" href="/styles.css?v=13">
 </head>
 <body class="landing">
 <header class="site"><div class="bar">
   <a class="brand" href="/"><img src="/assets/logo.png?v=3" alt="" width="36" height="36"><span class="wordmark"><span class="wm-box">Box</span>Buddy</span></a>
-  <nav class="site" id="site-nav"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/support/">Support</a></nav>
+  <nav class="site" id="site-nav"><a href="/#features">Features</a><a href="/support/">Support</a></nav>
   <a class="nav-cta" href="/#download">Get the app</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
 </div></header>
@@ -33,6 +33,8 @@
   </div>
   <div class="l-hero-visual">
     <figure class="phone"><img src="/assets/screens/home.jpg?v=5" alt="BoxBuddy home screen with four active packages, their status and arrival dates" fetchpriority="high" width="804" height="1748"></figure>
+    <div class="chip chip-a" aria-hidden="true"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i><p><b>Desk lamp</b>Delivered</p></div></div>
+    <div class="chip chip-b" aria-hidden="true"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.500 10.200-7.400 11.800a1 1 0 0 1-1.200 0C9.500 20.200 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></i><p><b>Running shoes</b>Now in Salt Lake City</p></div></div>
   </div>
 </div></section>
 
@@ -59,29 +61,80 @@
 
 <section class="l-more"><div class="wrap wide">
   <h2>Less to check, less to type</h2>
-  <dl>
-    <div><dt>Delivery alerts</dt><dd>Push notifications when a package's status changes.</dd></div>
-    <div><dt>Live Activities</dt><dd>Your next delivery on the Lock Screen and Dynamic Island.</dd></div>
-    <div><dt>Widgets</dt><dd>Home and Lock Screen widgets for what's arriving today.</dd></div>
-    <div><dt>Packages from your email</dt><dd>Connect Gmail or Outlook, or forward shipping emails, and packages are added for you. This is optional.</dd></div>
-  </dl>
+  <div class="feats">
+
+    <div class="feat full">
+      <div class="feat-copy">
+        <h3>Route map</h3>
+        <p>See where a package was last scanned, where it's been and where it's going.</p>
+        <ol class="stops">
+          <li>Seattle, WA<span>Picked up, Dec 28</span></li>
+          <li>Boise, ID<span>Departed facility, Dec 29</span></li>
+          <li class="now">Salt Lake City, UT<span>Arrived at facility, Dec 30</span></li>
+          <li class="next">Denver, CO<span>Estimated arrival, Jan 1</span></li>
+        </ol>
+      </div>
+      <div class="route">
+        <img src="/assets/screens/route.jpg?v=5" width="1240" height="806" loading="lazy" alt="BoxBuddy's map with a package's route from Seattle to Salt Lake City, and a dashed line on to Denver">
+        <svg viewBox="0 0 1240 806" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="ping" cx="674" cy="546" r="50"/><circle class="parcel" cx="350" cy="249" r="17"/></svg>
+      </div>
+    </div>
+
+    <div class="feat wide">
+      <div class="feat-copy">
+        <h3>Packages from your email</h3>
+        <p>Connect Gmail or Outlook, or forward shipping emails, and packages are added for you. This is optional.</p>
+      </div>
+      <div class="art art-mail" aria-hidden="true">
+        <div class="ui mail"><b>Shipped: "<mark>Running shoes</mark>"</b><span>Your Amazon package is on the way.<br>Order 112-0000000-0000000</span></div>
+        <div class="ui pkg"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></i><div><b>Running shoes</b><span>Amazon</span></div><em class="pill">In transit</em></div>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="feat-copy">
+        <h3>Delivery alerts</h3>
+        <p>Push notifications when a package's status changes.</p>
+      </div>
+      <div class="art art-alerts" aria-hidden="true">
+        <div class="ui note"><img src="/assets/logo.png?v=3" alt="" width="36" height="36"><div><b>Birthday gift</b><span>Your package is out for delivery</span></div><small>now</small></div>
+        <div class="ui note"><img src="/assets/logo.png?v=3" alt="" width="36" height="36"><div><b>Desk lamp</b><span>Your package was delivered</span></div><small>1d ago</small></div>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="feat-copy">
+        <h3>Widgets</h3>
+        <p>Your deliveries on the Home and Lock Screen.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="ui widget"><small>2 on the way</small>
+          <div class="go"><b>Birthday gift</b><span>Out for delivery</span><i class="bar" style="--p:90%"></i></div>
+          <div><b>Running shoes</b><span>In transit · Jan 1</span><i class="bar" style="--p:65%"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feat wide">
+      <div class="feat-copy">
+        <h3>Live Activities</h3>
+        <p>Your next delivery on the Lock Screen and Dynamic Island.</p>
+      </div>
+      <div class="art art-lock" aria-hidden="true">
+        <div class="clock">9:41</div>
+        <div class="ui live go">
+          <div class="live-top"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.500-5a2.500 2.500 0 0 1 0 5"/></svg></i><div><b>Birthday gift</b><span>USPS · Denver, CO</span></div><div class="end"><b>Out for delivery</b><span>Today by 8 PM</span></div></div>
+          <i class="bar" style="--p:90%"></i>
+          <span>Out for delivery — Dec 30, 8:05 AM</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </div></section>
 
-<section id="pricing" class="l-pricing"><div class="wrap wide">
-  <div class="pricing-card">
-    <div>
-      <h2>One subscription, everything included</h2>
-      <p>A paid subscription is required to add packages. Both plans have the same features and no package limit.</p>
-    </div>
-    <div>
-      <dl class="prices">
-        <div><dt>Yearly</dt><dd><strong>$29.99 per year</strong>after a 1-week trial for new subscribers</dd></div>
-        <div><dt>Weekly</dt><dd><strong>$4.99 per week</strong>no trial</dd></div>
-      </dl>
-      <p class="pricing-terms">Renews automatically until cancelled. Prices are for the United States and may differ in other countries.</p>
-    </div>
-  </div>
-  <p class="l-private"><strong>Private by design.</strong> You can start your trial without an account, and add Apple, Google or email sign-in later. We never sell your data.</p>
+<section class="l-private"><div class="wrap wide">
+  <p><strong>Private by design.</strong> You can start without an account, and add Apple, Google or email sign-in later. We never sell your data.</p>
 </div></section>
 
 </main>
@@ -91,12 +144,13 @@
     <p>Every package, one place</p>
   </div>
   <div class="foot-cols">
-    <div><h4>Product</h4><a href="/#features">Features</a><a href="/#pricing">Pricing</a></div>
+    <div><h4>Product</h4><a href="/#features">Features</a></div>
     <div><h4>Help</h4><a href="/support/">Support</a><a href="mailto:support@boxbuddy.net">Contact us</a></div>
     <div><h4>Legal</h4><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a></div>
   </div>
   <div class="foot-bottom">© 2026 BoxBuddy. All rights reserved. BoxBuddy is not affiliated with or endorsed by any carrier.</div>
 </div></footer>
 <script src="/menu.js"></script>
+<script src="/motion.js?v=1"></script>
 </body>
 </html>
